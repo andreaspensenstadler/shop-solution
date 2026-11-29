@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AccountNav } from "@/features/admin-identity";
 import { ProjectHeader } from "@/shared/components/project-header";
 import {
   Card,
@@ -82,7 +83,7 @@ const teams: {
 export default function DocsHub() {
   return (
     <>
-      <ProjectHeader />
+      <ProjectHeader account={<AccountNav />} />
       <main className="mx-auto max-w-6xl space-y-8 px-5 py-12 sm:px-8 sm:py-16">
         <header className="space-y-3">
           <h1 className="font-display text-5xl tracking-tight sm:text-6xl">

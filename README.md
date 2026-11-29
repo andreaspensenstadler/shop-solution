@@ -106,8 +106,8 @@ Open [localhost:3000](http://localhost:3000).
 - `/` displays the project starter page.
 - `/api/health` checks application liveness, not database readiness.
 - `/api/auth/*` is handled by Better Auth; persisted auth needs PostgreSQL and the applied migration.
-- In-repository login, admin, and seller screens remain team implementation
-  tasks. The separate Admin & Identity UI/API must be started by its own
+- `/login` and `/signup` use the shared Better Auth handler. Admin and seller
+  screens remain team implementation tasks. The separate Admin & Identity UI/API must be started by its own
   project.
 
 If PostgreSQL is not ready, check `docker compose ps` and `docker compose logs db`. If port 5432 is occupied, change the host port in `compose.yml` and update `DATABASE_URL` to match. Use `docker compose stop db` to stop the database while retaining its data volume.

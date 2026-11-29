@@ -1,6 +1,7 @@
 import { ArrowRight, Package, Search } from "lucide-react";
 import Link from "next/link";
 
+import { AccountNav } from "@/features/admin-identity";
 import { ProjectHeader } from "@/shared/components/project-header";
 import { Button } from "@/shared/components/ui/button";
 
@@ -40,7 +41,7 @@ const integrations = [
 export default function Home() {
   return (
     <>
-      <ProjectHeader />
+      <ProjectHeader account={<AccountNav />} />
       <main className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
         <div className="grid gap-10 border-b border-border-emphasis py-12 sm:py-20 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-20">
           <header>
